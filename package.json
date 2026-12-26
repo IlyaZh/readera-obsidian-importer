@@ -1,0 +1,32 @@
+{
+	"name": "readera-importer",
+	"version": "0.1.0",
+	"description": "Import book quotes, highlights, and notes from ReadEra backups and text exports into your Obsidian vault.",
+	"main": "dist/main.js",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"typecheck": "tsc -noEmit -skipLibCheck",
+		"test": "vitest run",
+		"test:watch": "vitest"
+	},
+	"keywords": [
+		"obsidian",
+		"readera",
+		"quotes",
+		"highlights",
+		"books",
+		"importer"
+	],
+	"license": "MIT",
+	"dependencies": {
+		"fflate": "^0.8.2"
+	},
+	"devDependencies": {
+		"@types/node": "^22.10.0",
+		"esbuild": "^0.24.2",
+		"obsidian": "latest",
+		"typescript": "^5.7.2",
+		"vitest": "^2.1.8"
+	}
+}

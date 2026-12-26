@@ -1,0 +1,10 @@
+{
+	"id": "readera-importer",
+	"name": "ReadEra Importer",
+	"version": "0.1.0",
+	"minAppVersion": "1.4.0",
+	"description": "Import book quotes, highlights, and notes from ReadEra backups and text exports into your vault.",
+	"author": "Ilia Zhitenev",
+	"authorUrl": "https://github.com/IlyaZh",
+	"isDesktopOnly": false
+}

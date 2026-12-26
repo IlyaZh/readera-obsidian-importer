@@ -1,0 +1,174 @@
+/* ReadEra Importer — Modal UI */
+
+.readera-import-modal .readera-import-desc {
+	color: var(--text-muted);
+	margin-top: 0;
+	margin-bottom: 12px;
+}
+
+.readera-import-modal .readera-file-row {
+	margin-bottom: 12px;
+}
+
+.readera-import-modal .readera-file-input {
+	width: 100%;
+	padding: 8px;
+	border: 1px dashed var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	background: var(--background-secondary);
+	cursor: pointer;
+}
+
+.readera-import-modal .readera-status {
+	font-size: var(--font-ui-small);
+	color: var(--text-muted);
+	margin-bottom: 10px;
+	min-height: 1.2em;
+}
+
+.readera-import-modal .readera-status.readera-status-error {
+	color: var(--text-error);
+}
+
+.readera-import-modal .readera-selection-controls {
+	display: flex;
+	gap: 8px;
+	margin-bottom: 8px;
+}
+
+.readera-import-modal .readera-link-btn {
+	font-size: var(--font-ui-smaller);
+	padding: 4px 10px;
+}
+
+.readera-import-modal .readera-book-list {
+	max-height: 45vh;
+	overflow-y: auto;
+	border: 1px solid var(--background-modifier-border);
+	border-radius: var(--radius-s);
+	padding: 4px;
+	margin-bottom: 16px;
+}
+
+.readera-import-modal .readera-book-item {
+	display: flex;
+	align-items: flex-start;
+	gap: 10px;
+	padding: 10px 8px;
+	border-radius: var(--radius-s);
+	cursor: pointer;
+}
+
+.readera-import-modal .readera-book-item:hover {
+	background: var(--background-modifier-hover);
+}
+
+.readera-import-modal .readera-book-checkbox {
+	margin-top: 3px;
+	flex-shrink: 0;
+}
+
+.readera-import-modal .readera-book-info {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	min-width: 0;
+}
+
+.readera-import-modal .readera-book-title {
+	font-weight: 500;
+	word-break: break-word;
+}
+
+.readera-import-modal .readera-book-meta {
+	font-size: var(--font-ui-smaller);
+	color: var(--text-muted);
+}
+
+.readera-import-modal .readera-modal-footer {
+	display: flex;
+	justify-content: flex-end;
+	gap: 8px;
+	margin-top: 8px;
+}
+
+/* ReadEra Highlight Styles — Callout mode (> [!quote|<color>]) */
+
+.callout[data-callout="quote"][data-callout-metadata="yellow"] {
+	--callout-color: 234, 179, 8;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="green"] {
+	--callout-color: 34, 197, 94;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="blue"] {
+	--callout-color: 59, 130, 246;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="red"] {
+	--callout-color: 239, 68, 68;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="purple"] {
+	--callout-color: 168, 85, 247;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="orange"] {
+	--callout-color: 249, 115, 22;
+}
+
+.callout[data-callout="quote"][data-callout-metadata="gray"] {
+	--callout-color: 148, 163, 184;
+}
+
+/* ReadEra Highlight Styles — Mark mode (<mark class="readera-hl-<color>">) */
+
+mark.readera-hl-yellow {
+	background-color: rgba(234, 179, 8, 0.28);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-green {
+	background-color: rgba(34, 197, 94, 0.25);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-blue {
+	background-color: rgba(59, 130, 246, 0.25);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-red {
+	background-color: rgba(239, 68, 68, 0.25);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-purple {
+	background-color: rgba(168, 85, 247, 0.25);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-orange {
+	background-color: rgba(249, 115, 22, 0.25);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
+
+mark.readera-hl-gray {
+	background-color: rgba(148, 163, 184, 0.28);
+	color: inherit;
+	padding: 0 2px;
+	border-radius: 2px;
+}
