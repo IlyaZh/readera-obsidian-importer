@@ -1,5 +1,4 @@
 import { describe, expect, it } from "vitest";
-import { DEFAULT_SETTINGS } from "../src/settings";
 import {
 	READERA_END_MARKER,
 	READERA_START_MARKER,
@@ -9,6 +8,14 @@ import {
 	sanitizeFileName,
 } from "../src/sync/markdownMerger";
 import type { ReadEraBook, ReadEraPluginSettings } from "../src/types";
+
+const DEFAULT_SETTINGS: ReadEraPluginSettings = {
+	targetFolder: "03 Resources/Books",
+	defaultTags: ["books"],
+	includePageNumbers: true,
+	includeTimestamp: false,
+	highlightColorStyle: "off",
+};
 
 const BASE_BOOK: ReadEraBook = {
 	title: "Database Internals",
