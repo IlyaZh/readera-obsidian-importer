@@ -7,5 +7,5 @@ RUN chown node:node /app
 
 USER node
 
-COPY --chown=node:node package.json ./
-RUN npm install --no-audit --no-fund
+COPY --chown=node:node package.json package-lock.json* ./
+RUN if [ -f package-lock.json ]; then npm ci --no-audit --no-fund; else npm install --no-audit --no-fund; fi

@@ -25,6 +25,69 @@ export class ReadEraSettingTab extends PluginSettingTab {
 		this.plugin = plugin;
 	}
 
+	getSettingDefinitions() {
+		return [
+			{
+				name: "Target folder",
+				desc: "Vault folder where imported book notes will be saved.",
+				control: {
+					type: "text" as const,
+					key: "targetFolder",
+					placeholder: "03 Resources/Books",
+					defaultValue: DEFAULT_SETTINGS.targetFolder,
+				},
+			},
+			{
+				name: "Default tags",
+				desc: "Comma-separated tags added to newly created book notes (without #).",
+				render: (setting: Setting) => {
+					setting.addText((text) =>
+						text
+							.setPlaceholder("books")
+							.setValue(this.plugin.settings.defaultTags.join(", "))
+							.onChange(async (value) => {
+								this.plugin.settings.defaultTags = parseTagsInput(value);
+								await this.plugin.saveSettings();
+							})
+					);
+				},
+			},
+			{
+				name: "Include page numbers",
+				desc: "Append page numbers to imported quotes when available.",
+				control: {
+					type: "toggle" as const,
+					key: "includePageNumbers",
+					defaultValue: DEFAULT_SETTINGS.includePageNumbers,
+				},
+			},
+			{
+				name: "Include highlight color",
+				desc: "Choose how ReadEra highlight colors are styled in Markdown.",
+				control: {
+					type: "dropdown" as const,
+					key: "highlightColorStyle",
+					defaultValue: DEFAULT_SETTINGS.highlightColorStyle,
+					options: {
+						off: "Off (plain Markdown)",
+						callout: "Callout (colored border)",
+						mark: "Highlight (<mark>)",
+						tag: "Inline tag (#readera/color)",
+					},
+				},
+			},
+			{
+				name: "Include timestamp",
+				desc: "Append the quote creation date when available in backups.",
+				control: {
+					type: "toggle" as const,
+					key: "includeTimestamp",
+					defaultValue: DEFAULT_SETTINGS.includeTimestamp,
+				},
+			},
+		];
+	}
+
 	display(): void {
 		const { containerEl } = this;
 		containerEl.empty();
