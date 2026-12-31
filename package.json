@@ -1,6 +1,6 @@
 {
 	"name": "readera-importer",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "Import book quotes, highlights, and notes from ReadEra backups and text exports into your Obsidian vault.",
 	"main": "dist/main.js",
 	"scripts": {
@@ -20,7 +20,7 @@
 	],
 	"license": "MIT",
 	"dependencies": {
-		"fflate": "0.8.2"
+		"fflate": "0.8.4"
 	},
 	"devDependencies": {
 		"@types/node": "^22.10.0",
