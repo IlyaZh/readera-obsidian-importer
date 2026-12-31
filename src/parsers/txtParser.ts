@@ -1,8 +1,8 @@
 import type { ReadEraBook, ReadEraQuote } from "../types";
 
 const NOTE_PREFIX_RE = /^(?:>\s*)?(?:\*{1,2})?(?:note|comment|заметка|комментарий)\s*:\s*(.+?)(?:\*{1,2})?$/i;
-const PAGE_ONLY_LINE_RE = /^(?:>\s*)?(?:\*{1,2})?[(\[]?\s*(?:p\.|pp\.|page|стр\.|с\.)\s*([0-9]+(?:[-–][0-9]+)?)\s*[)\]]?(?:\*{1,2})?$/i;
-const INLINE_PAGE_SUFFIX_RE = /\s*[(\[]\s*(?:p\.|pp\.|page|стр\.|с\.)\s*([0-9]+(?:[-–][0-9]+)?)\s*[)\]]\s*$/i;
+const PAGE_ONLY_LINE_RE = /^(?:>\s*)?(?:\*{1,2})?[([]?\s*(?:p\.|pp\.|page|стр\.|с\.)\s*([0-9]+(?:[-–][0-9]+)?)\s*[)\]]?(?:\*{1,2})?$/i;
+const INLINE_PAGE_SUFFIX_RE = /\s*[([]\s*(?:p\.|pp\.|page|стр\.|с\.)\s*([0-9]+(?:[-–][0-9]+)?)\s*[)\]]\s*$/i;
 const AUTHOR_PREFIX_RE = /^(?:author|автор)\s*:\s*(.+)$/i;
 const READERA_FOOTER_RE = /^(?:exported\s+from\s+readera|shared\s+via\s+readera|readera)\b/i;
 
